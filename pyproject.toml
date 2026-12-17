@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subnet-pulse"
+version = "0.1.0"
+description = "Read-only Bittensor subnet health & anomaly CLI"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+subnet-pulse = "subnet_pulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
