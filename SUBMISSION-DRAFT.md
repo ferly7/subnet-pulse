@@ -41,3 +41,14 @@ labelled example fixtures, 12 passing unit tests, README + exporter docs.
 - [ ] Demo video / walkthrough
 - [x] Short pitch (draft above)
 - n/a Testnet NetUID (Track 1 only)
+
+## Update 20 Dec 2026 (maturation, after checkpoint #2 submitted)
+Checkpoint #2 was submitted 20 Dec 2026; demo https://youtu.be/a49narnKU1Y.
+Maturation run same day: strict validation, emission/incentive analytics,
+severity alerts, grade + score breakdown, diff deltas/alert transitions,
+CLI --fail-under/--output/stdin/validate, clean RPC errors, 43 tests
+passing, live chain probe verified (docs/chain-probe-evidence.md),
+logo, pitch.mp4 + PITCH-SCRIPT.md, FINAL-CHECKLIST.md.
+Final deadline verified in dashboard: 19 Jan 2027 22:59 WIB.
+Still needed for final: Ferly's public TAO wallet address, pitch video
+upload link, X link if asked. Do not submit final before those exist.
